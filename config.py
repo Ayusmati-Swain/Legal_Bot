@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 
-load_dotenv()   # reads the .env file
+load_dotenv()   
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
@@ -21,3 +21,11 @@ EMBEDDING_MODEL = "gemini-embedding-001"
 EMBEDDING_DIMENSIONS = 768   # how many numbers per chunk
 
 REGISTRY_PATH = "data/registry.json"
+
+# Answer generation settings
+LLM_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
+TOP_K_RETRIEVE = 10             
+TOP_K_RERANK = 4                 
